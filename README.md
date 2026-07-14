@@ -1,5 +1,11 @@
 # IonicAngularSsrAttachShadowTypeError
 
+> [!NOTE]
+> The `codex/verify-pr-30967` branch tests the fallback proposed in
+> [ionic-team/ionic-framework#30967](https://github.com/ionic-team/ionic-framework/pull/30967)
+> with Ionic 8.8.13 and its bundled Stencil 4.43.5. See
+> [PR 30967 verification](./VERIFY_PR_30967.md) for the test procedure and results.
+
 This app was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.1.3, with the command:
 
 ```bash
