@@ -21,12 +21,12 @@ export function hydrateIonicComponents(doc: Document, appId: string) {
       typeof doc?.createElement?.('div')?.attachShadow === 'function';
 
     return hydrateDocument(doc, {
-      // Exact fallback proposed by ionic-team/ionic-framework#30967.
+      // PR fallback with the reviewer's proposed annotation setting.
       ...(supportsNativeAttachShadow
         ? { clientHydrateAnnotations: false }
         : {
             serializeShadowRoot: 'scoped',
-            clientHydrateAnnotations: true,
+            clientHydrateAnnotations: false,
           }),
       excludeComponents: [
         // overlays
